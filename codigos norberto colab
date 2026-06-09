@@ -1,0 +1,425 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/luanylima/TCC-LUANY/blob/main/codigos%20norberto%20colab\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "id": "nN-qMrhfw5JQ",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "a25f9848-f7f1-4d14-cf57-a78806a42a8a"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "digite o primeiro valor1\n",
+            "digite o segundo valor4\n",
+            "1.8888888888888888\n"
+          ]
+        }
+      ],
+      "source": [
+        "x = int(input (\"digite o primeiro valor\"))\n",
+        "y = int(input (\"digite o segundo valor\"))\n",
+        "z = (x**2+y**2)/(x-y)**2\n",
+        "\n",
+        "print(z)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "salario = float (input(\"digite seu salario\"))\n",
+        "reajuste = float (input(\"digite o a % do reajuste\"))\n",
+        "\n",
+        "novo_salario = salario *(1 + reajuste / 100)\n",
+        "\n",
+        "print(\"o seu novo salario\", novo_salario)"
+      ],
+      "metadata": {
+        "id": "IM6OqJLZw7it"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "nome1 = (input(\"digite o 1 nome\"))\n",
+        "nome2 = (input(\"digite o 2 nome\"))\n",
+        "nome3 = (input(\"digite o 3 nome\"))\n",
+        "nome4 = (input(\"digite o 4 nome\"))\n",
+        "nome5 = (input(\"digite o 5 nome\"))\n",
+        "\n",
+        "print(\"nome\", nome1)\n",
+        "print(\"nome\", nome2)\n",
+        "print(\"nome\", nome3)\n",
+        "print(\"nome\", nome4)\n",
+        "print(\"nome\", nome5)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "KMTCHEbDx9CP",
+        "outputId": "6acf9d89-6913-4e87-c600-fbcc52b1e94b"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "digite o 1 nomefabricio\n",
+            "digite o 2 nomefabricioo\n",
+            "digite o 3 nomefabrico\n",
+            "digite o 4 nomefabriciioo\n",
+            "digite o 5 nomerogerio\n",
+            "nome fabricio\n",
+            "nome fabricioo\n",
+            "nome fabrico\n",
+            "nome fabriciioo\n",
+            "nome rogerio\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "lista = [3 , 'abacate' , 9.7 , [5 , 6 , 3], \"python\",(3 , 'j')]\n",
+        "print( lista [2] )\n",
+        "print( lista [3] )\n",
+        "print( lista [3] [1] )\n",
+        "print( lista [4] )\n",
+        "print( lista [5] [0] )\n",
+        "print( lista [5] [1] )"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "mKGsGOXUpsKe",
+        "outputId": "e9b5f334-77ba-4c26-a429-a4440b0b8b88"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "9.7\n",
+            "[5, 6, 3]\n",
+            "6\n",
+            "python\n",
+            "3\n",
+            "j\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "lista = [3 , 'abacate' , 9.7 , 5 , 6 , 3, \"python\",3 , 'j']\n",
+        "print( lista [0] )\n",
+        "print( lista [1] )\n",
+        "print( lista [2] )"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "H-mx58nCxRoE",
+        "outputId": "88da9774-80f3-4414-da22-5454333f0e30"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "3\n",
+            "abacate\n",
+            "9.7\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "alunos = [ \"Marcos\", [8.0,  7.0, 6.0 ], \"Sergio\", [9.0, 8.5, 10.0] ]\n",
+        "\n",
+        "print (alunos[0] )\n",
+        "print (alunos[1] [0] )\n",
+        "print (alunos[1] [1] )\n",
+        "print (alunos[1] [2] )\n",
+        "\n",
+        "print (alunos[2],':', alunos[3] [0],alunos[3] [1],alunos[3] [2]  )\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "8iPCY3-Yx2T_",
+        "outputId": "b3970432-126c-406b-c3fd-1221ef87f008"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Marcos\n",
+            "8.0\n",
+            "7.0\n",
+            "6.0\n",
+            "Sergio : 9.0 8.5 10.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# colocar a caixa pra digitar o nome do aluno e apos as notas, guardar no vetor da estrutura e imprimir\n",
+        "\n",
+        "alunos[0] = input(\"Digite o nome do aluno: \")\n",
+        "alunos[1][0] = float(input(\"Digite a primeira nota \"))\n",
+        "alunos[1][1] = float(input(\"Digite a segunda nota \"))\n",
+        "alunos[1][2] = float(input(\"Digite a terceira nota \"))\n",
+        "\n",
+        "print (alunos[0], ':', alunos[1][0], alunos[1][1], alunos[1][2])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "9ioFDuSh17qC",
+        "outputId": "e48f7c58-96bc-467e-d1d4-8dd5fc85de68"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Digite o nome do aluno: asd\n",
+            "Digite a primeira nota 1\n",
+            "Digite a segunda nota 2\n",
+            "Digite a terceira nota 1\n",
+            "asd : 1.0 2.0 1.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "alunos = [\"\", [0.0, 0.0, 0.0]]\n",
+        "alunos[0] = input(\"Digite o nome do aluno: \")\n",
+        "alunos[1][0] = float(input(\"Digite a primeira nota \"))\n",
+        "alunos[1][1] = float(input(\"Digite a segunda nota \"))\n",
+        "alunos[1][2] = float(input(\"Digite a terceira nota \"))\n",
+        "\n",
+        "print (alunos[0])\n",
+        "print (alunos[1][0] )\n",
+        "print (alunos[1][1] )\n",
+        "print (alunos[1][2] )"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "CLawvBLY51FR",
+        "outputId": "3d605d86-787d-4c99-f2aa-8cd8c5b6697d"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Digite o nome do aluno: fabr\n",
+            "Digite a primeira nota 1\n",
+            "Digite a segunda nota 4\n",
+            "Digite a terceira nota 2\n",
+            "fabr\n",
+            "1.0\n",
+            "4.0\n",
+            "2.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "Lista = [1, 2, 3, 4, 6]\n",
+        "print (len( Lista )) #Retorna o tamanho da lista\n",
+        "print (min( Lista )) #Retorna o menor valor da lista\n",
+        "print (max( Lista )) #Retorna o maior valor da lista\n",
+        "print (sum( Lista )) #Retorna a soma dos valores da lista\n",
+        "(Lista.append( 25 )) #Adiciona um novo valor no final da lista\n",
+        "print ( Lista )\n",
+        "(Lista.extend ([40, 30, 50]))#Insere uma lista no final de outra lista\n",
+        "print ( Lista )\n",
+        "del Lista [ 3 ] #Remove um elemento da lista, dado seu indice.\n",
+        "print ( Lista)\n",
+        "25 in Lista #Verifica se um valor pertence à lista\n",
+        "Lista.sort() #Ordena em ordem crescente\n",
+        "print ( Lista)\n",
+        "Lista.reverse() #Inverte os elementos de uma lista\n",
+        "print ( Lista )"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "8eXZLSJDtfzw",
+        "outputId": "1859e111-932f-4d68-a0eb-8e890673d128"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "5\n",
+            "1\n",
+            "6\n",
+            "16\n",
+            "[1, 2, 3, 4, 6, 25]\n",
+            "[1, 2, 3, 4, 6, 25, 40, 30, 50]\n",
+            "[1, 2, 3, 6, 25, 40, 30, 50]\n",
+            "[1, 2, 3, 6, 25, 30, 40, 50]\n",
+            "[50, 40, 30, 25, 6, 3, 2, 1]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Concatenaçao, NÃO É SOMA\n",
+        "a = [ 0, 1, 2]\n",
+        "b = [3, 4 , 5]\n",
+        "c = [ 6, 7, 8]\n",
+        "d = a + b + c\n",
+        "print( d )"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "zmTo5r4Yzl5q",
+        "outputId": "4bdd3a70-58d0-4eef-ba13-02ae4587f592"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[0, 1, 2, 3, 4, 5, 6, 7, 8]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Repetiçao, NAO É MULTIPLICAÇAO\n",
+        "L = [1, 2]\n",
+        "R = L * 4\n",
+        "print ( R)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "qmZms9vC0PDS",
+        "outputId": "9145e077-5ba3-4cdb-ac35-889207cf1432"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[1, 2, 1, 2, 1, 2, 1, 2]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#L = [5, 7, 2, 9, 4, 1, 3], escreva um programa que imprima seguintes informaçoes\n",
+        "L = [5, 7, 2, 9, 4, 1, 3]\n",
+        "print (len( L ))\n",
+        "print (max( L ))\n",
+        "print (min( L ))\n",
+        "print (sum( L ))\n",
+        "L.sort() #Ordena em ordem crescente\n",
+        "print ( L )\n",
+        "L.reverse() #Inverte os elementos de uma lista\n",
+        "print ( L )\n",
+        "\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "VoRytVfL1lqh",
+        "outputId": "09dbf6c6-2592-4504-9507-2ebf89090c2e"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "7\n",
+            "9\n",
+            "1\n",
+            "31\n",
+            "[1, 2, 3, 4, 5, 7, 9]\n",
+            "[9, 7, 5, 4, 3, 2, 1]\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
